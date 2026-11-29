@@ -4,6 +4,12 @@ Conversor de vídeo para Windows basado en [FFmpeg](https://ffmpeg.org), con int
 Pensado para preparar películas y series para verlas en la tele: elige la configuración adecuada
 para cada archivo y explica cada opción con una ayuda integrada.
 
+**Descarga:** el programa portable está en [Releases](https://github.com/M4cGr3gor/Recodec/releases/latest).
+
+| | |
+|---|---|
+| ![Vídeo abierto con su información y las opciones de vídeo](docs/screenshots/video.png) | ![Pestaña de audio: pistas, formato y modo noche](docs/screenshots/audio.png) |
+
 ## Funciones
 
 - **Recodificación con la gráfica** (NVIDIA NVENC, Intel Quick Sync, AMD AMF) o con el procesador, a HEVC, H.264, AV1 y otros. Detecta qué codificadores funcionan de verdad en el equipo.
